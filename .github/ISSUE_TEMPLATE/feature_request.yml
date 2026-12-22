@@ -1,0 +1,48 @@
+name: Solicitud de Funcionalidad (Feature Request)
+description: Propón una nueva capacidad, mejora de búsqueda híbrida, herramienta o mejora de UX para AFIRUIS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por proponer mejoras para **AFIRUIS — Open Law Bolivia**!
+        Ten en cuenta nuestras reglas de arquitectura: desacoplamiento de modelos (`Model Factory`), prompts centralizados y verificador de *grounding* determinístico sin LLM.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área del proyecto
+      options:
+        - Backend — Nuevos Nodos / Agentes LangGraph
+        - Backend — Búsqueda Híbrida (`pgvector` / BM25 / RRF)
+        - Backend — Conectores Normativos / Jurisprudenciales
+        - Backend — Grounding Determinístico y Evaluación
+        - Frontend — UI / Experiencia de Usuario
+        - DevOps / CI / Documentación
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o necesidad que resuelve
+      description: Describe el caso de uso jurídico o técnico que motiva esta solicitud.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solución propuesta
+      description: Describe cómo debería funcionar la nueva característica y cómo encaja con la arquitectura actual.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: ¿Evaluaste otras opciones o librerías compatibles con Apache 2.0?
+    validations:
+      required: false

@@ -1,0 +1,31 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+
+# Cachés de testing y linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Datos locales, documentos descargados y experimentos
+data/
+scraped_docs/
+test_data/
+scratch/
+
+# Logs y salidas binarias
+*.log
+*.pdf

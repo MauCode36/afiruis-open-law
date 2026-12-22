@@ -1,0 +1,45 @@
+# ==============================================================================
+# AFIRUIS — Open Law Bolivia (.gitignore maestro del monorepo)
+# ==============================================================================
+
+# --- Python ---
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Node / Frontend ---
+**/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.agents/
+*.local
+
+# --- Secretos y variables de entorno ---
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# --- Datos masivos, scraping y archivos temporales ---
+jurisprudencia-mcp/data/
+jurisprudencia-mcp/scraped_docs/
+jurisprudencia-mcp/test_data/
+jurisprudencia-mcp/scratch/
+*.log
+*.sqlite
+*.db
+
+# --- Editores y sistema operativo ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

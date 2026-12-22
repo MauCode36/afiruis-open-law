@@ -1,0 +1,68 @@
+name: Propuesta de Jurisdiction Pack (Open Law)
+description: Propón la incorporación de un nuevo país, código normativo o tribunal al ecosistema abierto de AFIRUIS.
+title: "[Jurisdiction Pack]: "
+labels: ["jurisdiction-pack", "open-law", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Los **Jurisdiction Packs** permiten extender el motor multiagente y de *grounding* determinístico de AFIRUIS a nuevos países, códigos o tribunales manteniendo trazabilidad oficial y licencia abierta.
+        Consulta la sección **Cómo crear un Jurisdiction Pack** en [`CONTRIBUTING.md`](../../CONTRIBUTING.md) antes de enviar tu propuesta.
+
+  - type: input
+    id: jurisdiction_name
+    attributes:
+      label: País / Jurisdicción / Tribunal propuesto
+      description: Nombre oficial del país, jurisdicción subnacional o tribunal que deseas integrar.
+      placeholder: "Ej. Perú — Corte Suprema de Justicia / Tribunal Constitucional"
+    validations:
+      required: true
+
+  - type: input
+    id: language
+    attributes:
+      label: Idioma principal y configuración FTS
+      description: Idioma de los textos normativos/jurisprudenciales (ej. spanish, portuguese).
+      placeholder: "Ej. spanish"
+    validations:
+      required: true
+
+  - type: textarea
+    id: official_sources
+    attributes:
+      label: Fuentes oficiales públicas y URLs
+      description: Lista las gacetas oficiales, portales legislativos y repositorios de jurisprudencia públicos que se indexarán o consultarán.
+      placeholder: |
+        - Diario Oficial / Gaceta: https://...
+        - Portal de Jurisprudencia: https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: citation_formats
+    attributes:
+      label: Formatos oficiales de citación (para Grounding Determinístico)
+      description: Indica los patrones exactos de identificadores de normas y resoluciones (necesarios para las expresiones regulares del verificador sin LLM).
+      placeholder: |
+        - Leyes / Códigos: Ej. Ley N.º 1234, Art. 15
+        - Resoluciones judiciales: Ej. Casación N.º 1234-2024-Lima, Sentencia C-001/25
+    validations:
+      required: true
+
+  - type: textarea
+    id: legal_status
+    attributes:
+      label: Estatus de dominio público y términos de acceso
+      description: Confirma que los textos normativos/jurisprudenciales son de dominio público o de libre acceso conforme a la legislación local y detalla cualquier restricción técnica (rate limits, robots.txt).
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Confirmación de requisitos Open Law
+      options:
+        - label: Las fuentes propuestas son públicas y oficiales (no datos privados ni con derechos exclusivos de terceros).
+          required: true
+        - label: El paquete propuesto respetará la arquitectura de Model Factory (`src/config.py`) y grounding determinístico sin LLM (`grounding_node.py`).
+          required: true

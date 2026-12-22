@@ -1,0 +1,69 @@
+name: Reporte de Error (Bug Report)
+description: Reporta un fallo en el backend multiagente, herramientas de recuperación, grounding o interfaz web de AFIRUIS.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar **AFIRUIS — Open Law Bolivia**.
+        Por favor verifica que **no incluyas credenciales, archivos `.env`, ni expedientes privados con datos personales reales (PII)** en este reporte.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente afectado
+      description: ¿En qué parte del monorepo ocurre el problema?
+      options:
+        - Backend — Grafo LangGraph / Nodos (`jurisprudencia-mcp/src/nodes`)
+        - Backend — Herramientas Postgres / Lexivox (`jurisprudencia-mcp/src/tools`)
+        - Backend — Verificador de Grounding (`grounding_node.py`)
+        - Backend — API FastAPI / Configuración
+        - Frontend — Interfaz React / Vite (`frontend/`)
+        - Infraestructura / CI / Documentación
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del error
+      description: Explica de forma clara y concisa qué salió mal.
+      placeholder: Ej. El nodo de síntesis omite el número de Auto Supremo cuando...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      description: Indica la consulta jurídica, comando o flujo exacto para reproducir el problema.
+      placeholder: |
+        1. Ejecutar `python src/main.py --query "..."`
+        2. Observar la salida del nodo...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Comportamiento esperado vs. observado
+      description: ¿Qué esperabas que ocurriera y qué ocurrió realmente?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o trazas de error (anonimizados)
+      description: Pega el stacktrace o salida relevante (asegúrate de ocultar claves API y datos sensibles).
+      render: shell
+
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno de ejecución
+      description: Sistema operativo, versión de Python / Node.js y modelo LLM configurado.
+      placeholder: "Ej. Ubuntu 24.04 / Windows 11, Python 3.11, Node 22, gpt-4o-mini"
+    validations:
+      required: false

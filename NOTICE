@@ -1,0 +1,28 @@
+AFIRUIS — Open Law Bolivia
+Copyright 2026 AFIRUIS Contributors
+
+Este producto incluye software de código abierto desarrollado dentro de la
+iniciativa AFIRUIS — Open Law Bolivia, licenciado bajo Apache License,
+Version 2.0 (consulte el archivo LICENSE para los términos completos).
+
+ATRIBUCIÓN DE FUENTES PÚBLICAS Y DOMINIO NORMATIVO
+-------------------------------------------------
+El código fuente de AFIRUIS (orquestación multiagente, herramientas de
+recuperación híbrida, verificadores determinísticos e interfaz de usuario)
+constituye software libre bajo licencia Apache 2.0.
+
+Los textos legales, normativos y resoluciones judiciales indexados, consultados
+o enlazados por el sistema provienen de fuentes oficiales y repositorios
+públicos, incluyendo de manera enunciativa:
+  - Tribunal Supremo de Justicia (TSJ) del Estado Plurinacional de Bolivia
+  - Tribunal Constitucional Plurinacional (TCP) de Bolivia
+  - Gaceta Oficial del Estado Plurinacional de Bolivia
+  - Portal legislativo Lexivox (https://www.lexivox.org)
+
+Dichas leyes, decretos, códigos, autos supremos y sentencias constitucionales
+pertenecen al dominio público normativo y jurisprudencial conforme a la
+legislación vigente sobre propiedad intelectual aplicable a los actos y textos
+oficiales de los órganos del Estado. AFIRUIS no reclama derechos de autor sobre
+el contenido de las normas jurídicas ni de las resoluciones judiciales citadas,
+y exige mantener las referencias oficiales en cualquier redistribución o obra
+derivada.
